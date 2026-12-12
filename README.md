@@ -14,6 +14,11 @@ I'm interested in applying mathematics, statistics, and machine learning to solv
 - Deep Learning
 - Data Analytics
 
+## Currently Working On
+- Completing my M.S. in Data Science at UVA
+- Building my data science project3 portfolio
+- Strengthening my Python, SQL, and Git skills
+
 ## Connect with Me
 [LinkedIn](www.linkedin.com/in/markcurrin)
 
